@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #fdeaea, #fff5f5);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: #c0392b;
+  background: white;
+  padding: 30px 50px;
+  border-radius: 12px;
+  border-bottom: 6px solid #c0392b;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
